@@ -2,17 +2,17 @@
 
 I'm a fourth-year Statistics student at the University of British Columbia with a minor in Data Science. My projects span predictive modeling, applied statistics, and software development.
 
-## Independent projects
+## Independent project designs
 
 ### Game Performance Predictor
 **Python · XGBoost · Streamlit**
 
-Built an interactive tool that estimates game frame rates from hardware specifications and graphics settings. The dashboard translates predicted FPS into playability categories to make it easier to compare PC configurations.
+A design for estimating game frame rates from hardware specifications and graphics settings. The proposed dashboard translates FPS estimates into playability categories for comparing PC configurations.
 
 ### Student Dropout Risk Predictor
 **Python · Logistic regression · Survival analysis**
 
-Explored how attendance, grades, and demographic variables relate to student dropout risk. Used logistic regression to estimate risk and survival analysis to examine when it emerges, with a dashboard to summarize the model's findings. This was an exploratory project, not a tool for making decisions about individual students.
+An exploratory design for studying how attendance, grades, and demographic variables relate to dropout. The proposed approach pairs logistic regression for risk estimation with survival analysis for timing, with a dashboard to summarize patterns.
 
 ## Academic projects
 
